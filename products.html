@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Gym Supplement Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>💪 Gym Supplement Store</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-page">
+        <div class="container">
+            <h2>🏪 Shop All Supplements</h2>
+            <div class="products-grid">
+                <!-- Protein Supplements -->
+                <div class="product-card">
+                    <div class="product-image">🥛</div>
+                    <h3>Whey Protein 2kg</h3>
+                    <p class="description">Premium 100% whey protein concentrate</p>
+                    <p class="price">₹3,499</p>
+                    <button class="add-to-cart" data-id="1" data-name="Whey Protein 2kg" data-price="3499">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🍶</div>
+                    <h3>Casein Protein</h3>
+                    <p class="description">Slow-digesting protein for overnight recovery</p>
+                    <p class="price">₹4,199</p>
+                    <button class="add-to-cart" data-id="2" data-name="Casein Protein" data-price="4199">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🌿</div>
+                    <h3>Plant Protein</h3>
+                    <p class="description">Vegan-friendly pea and rice protein blend</p>
+                    <p class="price">₹3,799</p>
+                    <button class="add-to-cart" data-id="3" data-name="Plant Protein" data-price="3799">Add to Cart</button>
+                </div>
+
+                <!-- Creatine -->
+                <div class="product-card">
+                    <div class="product-image">⚡</div>
+                    <h3>Creatine Monohydrate</h3>
+                    <p class="description">300g pure creatine monohydrate powder</p>
+                    <p class="price">₹1,999</p>
+                    <button class="add-to-cart" data-id="4" data-name="Creatine Monohydrate" data-price="1999">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">💥</div>
+                    <h3>Creatine HCL</h3>
+                    <p class="description">No loading required, better absorption</p>
+                    <p class="price">₹2,499</p>
+                    <button class="add-to-cart" data-id="5" data-name="Creatine HCL" data-price="2499">Add to Cart</button>
+                </div>
+
+                <!-- Pre-Workout -->
+                <div class="product-card">
+                    <div class="product-image">🔥</div>
+                    <h3>Pre-Workout Energizer</h3>
+                    <p class="description">Advanced formula with beta-alanine</p>
+                    <p class="price">₹2,499</p>
+                    <button class="add-to-cart" data-id="6" data-name="Pre-Workout Energizer" data-price="2499">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">⚡</div>
+                    <h3>Nitric Oxide Booster</h3>
+                    <p class="description">For better pumps and vascularity</p>
+                    <p class="price">₹2,199</p>
+                    <button class="add-to-cart" data-id="7" data-name="Nitric Oxide Booster" data-price="2199">Add to Cart</button>
+                </div>
+
+                <!-- BCAA & Amino Acids -->
+                <div class="product-card">
+                    <div class="product-image">🛡️</div>
+                    <h3>BCAA 2:1:1</h3>
+                    <p class="description">Branch chain amino acids for recovery</p>
+                    <p class="price">₹1,899</p>
+                    <button class="add-to-cart" data-id="8" data-name="BCAA 2:1:1" data-price="1899">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🔬</div>
+                    <h3>EAAs Complex</h3>
+                    <p class="description">Essential amino acids for muscle building</p>
+                    <p class="price">₹2,299</p>
+                    <button class="add-to-cart" data-id="9" data-name="EAAs Complex" data-price="2299">Add to Cart</button>
+                </div>
+
+                <!-- Vitamins & Health -->
+                <div class="product-card">
+                    <div class="product-image">💊</div>
+                    <h3>Multivitamin</h3>
+                    <p class="description">Complete vitamin support for athletes</p>
+                    <p class="price">₹899</p>
+                    <button class="add-to-cart" data-id="10" data-name="Multivitamin" data-price="899">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🔄</div>
+                    <h3>L-Glutamine</h3>
+                    <p class="description">Recovery and immune support</p>
+                    <p class="price">₹1,499</p>
+                    <button class="add-to-cart" data-id="11" data-name="L-Glutamine" data-price="1499">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🐟</div>
+                    <h3>Omega-3 Fish Oil</h3>
+                    <p class="description">Joint support and inflammation reduction</p>
+                    <p class="price">₹1,299</p>
+                    <button class="add-to-cart" data-id="12" data-name="Omega-3 Fish Oil" data-price="1299">Add to Cart</button>
+                </div>
+
+                <!-- Mass Gainers -->
+                <div class="product-card">
+                    <div class="product-image">🏋️</div>
+                    <h3>Mass Gainer</h3>
+                    <p class="description">High calorie weight gainer</p>
+                    <p class="price">₹4,999</p>
+                    <button class="add-to-cart" data-id="13" data-name="Mass Gainer" data-price="4999">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">💪</div>
+                    <h3>Weight Gainer Pro</h3>
+                    <p class="description">Advanced formula with complex carbs</p>
+                    <p class="price">₹5,499</p>
+                    <button class="add-to-cart" data-id="14" data-name="Weight Gainer Pro" data-price="5499">Add to Cart</button>
+                </div>
+
+                <!-- Testosterone Boosters -->
+                <div class="product-card">
+                    <div class="product-image">👑</div>
+                    <h3>Testosterone Booster</h3>
+                    <p class="description">Natural testosterone support</p>
+                    <p class="price">₹3,299</p>
+                    <button class="add-to-cart" data-id="15" data-name="Testosterone Booster" data-price="3299">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Gym Supplement Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
